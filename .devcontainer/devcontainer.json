@@ -1,0 +1,41 @@
+{
+    "name": "Google Antigravity - Dev Container",
+    "dockerComposeFile": "compose.yaml",
+    "service": "workspace",
+    "workspaceFolder": "/workspace/${localWorkspaceFolderBasename}",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "workbench.iconTheme": "material-icon-theme",
+                "editor.formatOnSave": true,
+                "editor.codeActionsOnSave": {
+                    "source.fixAll": "always",
+                    "source.organizeImports": "always",
+                    "source.organizeImports.ruff": "always",
+                    "source.sortImports": "always"
+                },
+                "editor.rulers": [
+                    80,
+                    120
+                ],
+                "editor.wordWrap": "on",
+                "files.autoSave": "onFocusChange",
+                "files.insertFinalNewline": true,
+                "files.trimFinalNewlines": true,
+                "files.trimTrailingWhitespace": true,
+                "git.autofetch": true,
+                "search.showLineNumbers": true,
+                "todo-tree.ripgrep.ripgrep": "/usr/bin/rg"
+            },
+            "extensions": [
+                "aaron-bond.better-comments",
+                "PKief.material-icon-theme",
+                "Gruntfuggly.todo-tree",
+                "ms-vscode.live-server",
+                "shd101wyy.markdown-preview-enhanced",
+                "ms-vscode.live-server"
+            ]
+        }
+    },
+    "remoteUser": "dev.user"
+}

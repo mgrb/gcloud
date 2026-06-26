@@ -1,0 +1,19 @@
+services:
+  workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - USER_NAME=${USER_NAME:-dev.user}
+        - USER_UID=${USER_ID:-1000}
+        - USER_GID=${USER_GID:-1000}
+    hostname: workspace.local
+    volumes:
+      - ../..:/workspace:cached
+    command: sleep infinity
+    networks:
+      - workspace-network
+
+networks:
+  workspace-network:
+    driver: bridge
